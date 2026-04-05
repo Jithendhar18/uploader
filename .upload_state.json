@@ -1,0 +1,898 @@
+{
+  "/Users/tanvibirelli/Desktop/uploader/Ramayana.pdf": {
+    "book_id": 428,
+    "chapters": {
+      "The Ramayana": {
+        "uploaded_hashes": [
+          "5041197dadee20ec",
+          "913985ced3ece097",
+          "8532d7358ddc6bd3"
+        ],
+        "chapter_id": 430
+      },
+      "(The Bridal of Sita)": {
+        "uploaded_hashes": [
+          "6769ff4098682d03",
+          "61613bd43a6c1565",
+          "a8c74467f2eb33e7",
+          "3977032cad37d81a",
+          "35eace8681ceebe2",
+          "f28dde8fcde00654",
+          "3a99da421efb9b93"
+        ],
+        "chapter_id": 434
+      },
+      "(The Banishment)": {
+        "uploaded_hashes": [
+          "c5cdfa7dbdd1cf49",
+          "f46fe5fce431b535",
+          "b4b488d0cd4a36db",
+          "4775fec8ad6c5b34",
+          "f4008127b2f531d5",
+          "7492b7612c35848a",
+          "9a9038d00019343f",
+          "c7df0dac67d8b162",
+          "05a5e78b7bf451bb",
+          "c588a2320f77c706"
+        ],
+        "chapter_id": 442
+      },
+      "(The Death of the King)": {
+        "uploaded_hashes": [
+          "451a8ea4baf663a9",
+          "434a46b70bc61c8e",
+          "2de0ed0f1c0c8a6c",
+          "3c4c8e00bc623674",
+          "aa614be84cbd117b",
+          "fd3c0de493a2b897",
+          "d005b82fdd4b5096",
+          "30a7cfe642cd28db",
+          "8bf6ae41a088b62a",
+          "83bb482d43108c4e",
+          "6aa7056b52a43cab",
+          "11adc7499585b39a"
+        ],
+        "chapter_id": 453
+      },
+      "(The Meeting of the Princes)": {
+        "uploaded_hashes": [
+          "9806d3d0b74ffc82",
+          "4c0f7538bd491c69",
+          "a32bd4ab6600d525",
+          "5964f8063a6e235b",
+          "946e7aa014119bd6",
+          "f637c53f51e717d2",
+          "3702f1dd147fa255"
+        ],
+        "chapter_id": 466
+      },
+      "(On the Banks of the Godavari)": {
+        "uploaded_hashes": [
+          "9c1a4b2090cf74fe",
+          "4fe818f959408ad7",
+          "a1cad6f85877df9d",
+          "a51e7551e6a6ed15",
+          "9cef2610bd03a2d8",
+          "20984ceb096c8164"
+        ],
+        "chapter_id": 474
+      },
+      "Book VI. Sita-Harana (Sita Lost)": {
+        "uploaded_hashes": [
+          "bda31eb2cbc48863",
+          "71ed89e4c64250f1",
+          "bc1fc5e95086b241",
+          "9a138a6e7e72b3e5",
+          "36d48d00cf807856",
+          "2de5e711cf7ab8b8",
+          "37fa71d0f1c16756"
+        ],
+        "chapter_id": 481
+      },
+      "(In the Nilgiri Mountains)": {
+        "uploaded_hashes": [
+          "4a64422912e4f3a9",
+          "e20e867c8e23801e",
+          "2ce670a32780773c",
+          "590c9b1494a64ba0",
+          "32bd698356dde120",
+          "f65eb556a3d5632f"
+        ],
+        "chapter_id": 489
+      },
+      "Book VIII. Sita-Sandesa (Sita Discovered)": {
+        "uploaded_hashes": [
+          "bd33fd14cdb90255",
+          "487cdcd4411e06a1",
+          "8f12ff2ccee096a8",
+          "790d217f2c99b94d"
+        ],
+        "chapter_id": 496
+      },
+      "(The Council of War)": {
+        "uploaded_hashes": [
+          "7393e28889a9c148",
+          "0175b9708d9485dc",
+          "8432b9d067c9f57a",
+          "53bf997d5d92a060"
+        ],
+        "chapter_id": 501
+      },
+      "(The War in Ceylon)": {
+        "uploaded_hashes": [
+          "b1d290d4a1fce6e9",
+          "124236b128ced571",
+          "77752015a84ebaf7",
+          "7d05851de40d871b",
+          "bfe2e3efbfd46577",
+          "08fc7897f4bc2935",
+          "0a7d295acb917245",
+          "d5b78e0ed2ed1f57",
+          "1c90d6f99f1ceb4e",
+          "6b5dc0f7328a223f",
+          "1c3e2eea1386e4e9"
+        ],
+        "chapter_id": 506
+      },
+      "(Rama\u2019s Return and Consecration)": {
+        "uploaded_hashes": [
+          "be5b8a5210326914",
+          "4ef89052cde8ec1d",
+          "d1d293756490dc44",
+          "097321546addbeed"
+        ],
+        "chapter_id": 518
+      },
+      "(Sacrifice of the Horse)": {
+        "uploaded_hashes": [
+          "8c3312bb151525f1",
+          "b726899b5d128f0f",
+          "12f9b1c1667e9742",
+          "aa8be2fcad9a29b2"
+        ],
+        "chapter_id": 523
+      },
+      "Conclusion": {
+        "uploaded_hashes": [
+          "48c713288f54103b"
+        ],
+        "chapter_id": 528
+      },
+      "Epilogue by the Translator": {
+        "uploaded_hashes": [
+          "514eb06bd8a0a53d",
+          "49806ed05714cb8a",
+          "ca9dba53d1dc622d",
+          "c28c81cd34bd350c",
+          "2f9f14002b0792fc",
+          "eb9090321187b389",
+          "f4e9fec6c46d1c53",
+          "caa81729b2000ac5"
+        ],
+        "chapter_id": 530
+      },
+      "Glossary": {
+        "uploaded_hashes": [
+          "9c49d7521563bfc4",
+          "c14e6928ad20f0b6"
+        ],
+        "chapter_id": 539
+      }
+    },
+    "shelf_id": 429
+  },
+  "/Users/tanvibirelli/Desktop/uploader/aws support.pdf": {
+    "book_id": 542,
+    "chapters": {
+      "AWS Support": {
+        "uploaded_hashes": [
+          "7975e0fb1161de4e"
+        ],
+        "chapter_id": 544
+      },
+      "Table of Contents": {
+        "uploaded_hashes": [
+          "e308e48106708fca",
+          "04aa1b9035911197",
+          "1b3d1285eef6a071",
+          "39dc7c6a73e53376",
+          "44843080b8be0508",
+          "d30f4b690c9a10db",
+          "584f560c6587ec7e",
+          "ffbb89e9cba8e226",
+          "a0726a0a2785bad6",
+          "5c66bfed111c6139",
+          "7801f2b43a591d6d",
+          "8d696c85f8b00462",
+          "9faadb7ab71e6d5e",
+          "081b474f61482a21"
+        ],
+        "chapter_id": 546
+      },
+      "Getting started with AWS Support": {
+        "uploaded_hashes": [
+          "634a32cb06caeb78"
+        ],
+        "chapter_id": 561
+      },
+      "AI-enhanced troubleshooting in the Support Center Console": {
+        "uploaded_hashes": [
+          "f3fe0ebab5879d15",
+          "1242dfc129b3624e",
+          "11517eff0dd33837",
+          "a75d4c1057b3dd2f",
+          "a49040abfcd6731b",
+          "b9b85b32d28f7e90",
+          "9b586aec3e9c6b2b",
+          "02affbb5123d6aa2"
+        ],
+        "chapter_id": 563
+      },
+      "Virtual meetings with AWS Support": {
+        "uploaded_hashes": [
+          "4147c756f2af9d2a"
+        ],
+        "chapter_id": 572
+      },
+      "Case management": {
+        "uploaded_hashes": [
+          "cb28b98f44eb8fb0",
+          "17b40e94246457f0",
+          "5a132e7d6b0319c3"
+        ],
+        "chapter_id": 574
+      },
+      "Request a service quota increase": {
+        "uploaded_hashes": [
+          "2cb6b4d301991d49"
+        ],
+        "chapter_id": 578
+      },
+      "management": {
+        "uploaded_hashes": [
+          "0b2c5fe5b462d5a6",
+          "f399ae4bb2e6ef8f",
+          "d25a0db8c9e26f85",
+          "feadd459c4a0e9b6",
+          "591ba1eabcb82d5b",
+          "10ece807d29b4697",
+          "2a0784cafe9449de",
+          "ad0d5447d9b22ef4"
+        ],
+        "chapter_id": 580
+      },
+      "Using AWS Support with an AWS SDK": {
+        "uploaded_hashes": [
+          "36513f41929590ef"
+        ],
+        "chapter_id": 589
+      },
+      "operations": {
+        "uploaded_hashes": [
+          "ee9047ad69e0c29a",
+          "119903f182e65ae4"
+        ],
+        "chapter_id": 591
+      },
+      "Testing Support Center Console API calls": {
+        "uploaded_hashes": [
+          "49369a7f8bc6f9fc"
+        ],
+        "chapter_id": 594
+      },
+      "About the AWS Support API": {
+        "uploaded_hashes": [
+          "302bb859758d0b72"
+        ],
+        "chapter_id": 596
+      },
+      "AWS Trusted Advisor": {
+        "uploaded_hashes": [
+          "e54a73a0c417bc59",
+          "1fae43bb4b96eb1f",
+          "7f7ca0a868f85461"
+        ],
+        "chapter_id": 598
+      },
+      "Endpoints": {
+        "uploaded_hashes": [
+          "85d319edd922aaa7"
+        ],
+        "chapter_id": 600
+      },
+      "Support in AWS SDKs": {
+        "uploaded_hashes": [
+          "76d5a1aa36e3e42b"
+        ],
+        "chapter_id": 602
+      },
+      "AWS Support Plans": {
+        "uploaded_hashes": [
+          "23b05484bb044ef3"
+        ],
+        "chapter_id": 604
+      },
+      "Features of AWS Support Plans": {
+        "uploaded_hashes": [
+          "2495772b003728ef"
+        ],
+        "chapter_id": 606
+      },
+      "What is AWS Uni\ufb01ed Operations": {
+        "uploaded_hashes": [
+          "ade4704e8b1db638",
+          "eed058517f4f0718",
+          "c7fe3094170b2ad1",
+          "0898e33000fb118c",
+          "56a8dbb71f0a66d0",
+          "329fa2ff98f9fe2a",
+          "af47576f6ce1dd95",
+          "2d10b8f5e6c3b709",
+          "00c6e895ec0075d6"
+        ],
+        "chapter_id": 608
+      },
+      "Change AWS Support Plans": {
+        "uploaded_hashes": [
+          "b849e75a185b5012"
+        ],
+        "chapter_id": 618
+      },
+      "Con\ufb01gure promotional plan expiration noti\ufb01cations": {
+        "uploaded_hashes": [
+          "1fad47a78866e03f"
+        ],
+        "chapter_id": 620
+      },
+      "Developer, Business, and Enterprise On-Ramp end of support": {
+        "uploaded_hashes": [
+          "18d0f50c1a57161d"
+        ],
+        "chapter_id": 622
+      },
+      "Get started with Trusted Advisor Recommendations": {
+        "uploaded_hashes": [
+          "b597442a06a1166e",
+          "23096682082078fe",
+          "f6ca3ef2ec899b2c",
+          "031e046a302df124"
+        ],
+        "chapter_id": 626
+      },
+      "Get started with the Trusted Advisor API": {
+        "uploaded_hashes": [
+          "99f078f20da6be9d",
+          "441ddbd2d1e6ecb3"
+        ],
+        "chapter_id": 631
+      },
+      "Using Trusted Advisor as a web service": {
+        "uploaded_hashes": [
+          "c87a692958e3fcfd",
+          "e3744b2a3efede89",
+          "464bd880f626a6da"
+        ],
+        "chapter_id": 634
+      },
+      "Organizational view for AWS Trusted Advisor": {
+        "uploaded_hashes": [
+          "d6bfcf1c40c3be49",
+          "48a16f1d6c498b8f",
+          "e66f24cf7f94b53c",
+          "ed2f6d533062e21d",
+          "9aab504c190df437",
+          "4d05cf36d0265bcf",
+          "7e589cc35dc25f1d",
+          "5354be1bfe86ad53",
+          "ac10fcf1391f2885"
+        ],
+        "chapter_id": 638
+      },
+      "View AWS Trusted Advisor checks powered by AWS Con\ufb01g": {
+        "uploaded_hashes": [
+          "edcad0cf07a93d40",
+          "19a464da4a805d0e"
+        ],
+        "chapter_id": 648
+      },
+      "Advisor": {
+        "uploaded_hashes": [
+          "254aa85c1de967cb",
+          "5dec4ab02b1ff820",
+          "a90b56c47f32e4f0",
+          "8a2d0311571346d9",
+          "43fc7619f7b5bc53",
+          "3f2e703707e7cc2b"
+        ],
+        "chapter_id": 651
+      },
+      "Opt in AWS Compute Optimizer for Trusted Advisor checks": {
+        "uploaded_hashes": [
+          "1c079b40023a3628"
+        ],
+        "chapter_id": 657
+      },
+      "Get started with AWS Trusted Advisor Priority": {
+        "uploaded_hashes": [
+          "e0d326c4c6bbf3cc",
+          "4fbba4c8e7f5fa78",
+          "9b005d3a292385bf",
+          "5db06e3725e3c94b",
+          "bf70ab4abb0cb8fa",
+          "a142cac46c5e00c8",
+          "cdc350a609ed5d28"
+        ],
+        "chapter_id": 659
+      },
+      "AWS Trusted Advisor check reference": {
+        "uploaded_hashes": [
+          "e2a9b12a8e166858",
+          "62346c60e98cf124",
+          "14e19d9a5187c978",
+          "30897532c8420d14",
+          "f4fec3c2fb1bd4fa",
+          "9c30f4efdf040040",
+          "7c884d7c530f906e",
+          "133b6e06141d5ac5",
+          "ff07372b3a9a08d0",
+          "22a094519f4d40b8",
+          "732d1bfde5bf6fd9",
+          "e8f18c55d3e7fa5f",
+          "b611cd7ac9ac1fc2",
+          "00c70bd3d9e4b6ea",
+          "ba78a27abda5b4c1",
+          "926fdaa82a1a3641",
+          "e965c21fc4edb5e5",
+          "8fa113ad79141003",
+          "d3866922262faade",
+          "7f2b5298ceb43f23",
+          "9915390522f81aff",
+          "e55ffe208e0accaf",
+          "40e2bc3a1f38d7df",
+          "b9cb75bacee1cb0a",
+          "c83ffe08e42aa4b5",
+          "99b93b0d30ef10a4",
+          "61d697ce8cdf2698",
+          "d85cc67a760da135",
+          "87a5d4a043c43e51",
+          "e46e1f50835b04c9",
+          "20bf4b0e93e77773",
+          "9c185ba0d850e53c",
+          "d38dddca0fe564c5",
+          "2608aa4ea2e89e42",
+          "306aaf8c4287aa9a",
+          "a3925d4a322f46ab",
+          "06adcfb73c6b35b8",
+          "22b2ed3c4dfd9456",
+          "5d8c4cb7a1465fe1",
+          "59ac116ea97d95f4",
+          "01fe877e4f3659c6",
+          "12c8e3a273b866d4",
+          "a3f4bb677e9eec7b",
+          "064a3e72805bd1ba",
+          "3550ac6fb5a77a7a",
+          "752faeb9e1deffaa",
+          "b5dfdc5316fa609a",
+          "1072981afd899305",
+          "1c3b625efb2e098f",
+          "ee53cfb2e1275fa0",
+          "ac046dfae370a606",
+          "9e76cc199fef4165",
+          "02766ba6eebadc8f",
+          "309eec485dbdfd88",
+          "a48ca1f4d59b2662",
+          "f4dac21f71fd2278",
+          "1d18ba0b7c4a78ec",
+          "32e1c28ba66f0bfd",
+          "d1d2357c0f27f509",
+          "28151201955da41d",
+          "9aab4d9579b5a34f",
+          "17cd16f2d6c2988b",
+          "84a20edf02fd6a13",
+          "af5879d8fdcdb42f",
+          "a6d446ee7507a19c",
+          "89986b229fc20497",
+          "3673c5af1f6ec037",
+          "6bd30002b6832b11",
+          "94dc2b67a31d3ee4",
+          "4a95697302fe5465",
+          "86d4d599a297ce79",
+          "901fe23e217dfa78",
+          "27a615f1775e5621",
+          "32b235946de14e1b",
+          "0b47839857d474ee",
+          "ad09c99a5b92277b",
+          "b82c09288fcf33fb",
+          "ac4aa692e82fd566",
+          "b253121ce3e3f078",
+          "a0dbab23708825cf",
+          "1ded3892c5394deb",
+          "f6002f65cbbc1584",
+          "1f516f35955670ab",
+          "76c4fdd9b14757be",
+          "260e4a19959df4ca",
+          "e3dbaaf84dc75fcd",
+          "43efab278593e024",
+          "a1ee63ad92694507",
+          "c312a267942e9b8b",
+          "119447540d82cad1",
+          "2a45c03bd8a2cea6",
+          "39e9e1064f12ee38",
+          "ecaa243c4a5fd174",
+          "0897d241bad3fae7",
+          "a05f4c550e746c6a",
+          "e6ef278c038cefd6",
+          "dcdfd3c0b3ace6c0",
+          "46e7b3c6e16f97f3",
+          "51268d1c1d327826",
+          "d568005445be372c",
+          "135ab0638a08ca65",
+          "1dfd6630c65444e5",
+          "1cea7b0be8b8f889",
+          "355d473ed1957728",
+          "c0817c50bb98fef7",
+          "ecdf1cae27288196",
+          "54925438604870a7",
+          "2900a4b82b1edc2a",
+          "fb2c3734487c2b7c",
+          "05654431c56f4919",
+          "bbe008a994b9d310",
+          "88bebcbd763eb3f4",
+          "1d7cb1a93518e69a",
+          "94fe4f106a1f9731",
+          "9ec99be87ebe0ad1",
+          "1ed993721b296646",
+          "5585930d927d3614",
+          "3d99d061db69187b",
+          "daac929a8e8ccfe3",
+          "1ce4c7afc32b5645",
+          "96edb4f42133167b",
+          "fd7e723f2396bba0",
+          "00ec0b1d94a86f91",
+          "7bcda312da5165c4",
+          "3fc6407975f2565e"
+        ],
+        "chapter_id": 667
+      },
+      "Change log for AWS Trusted Advisor": {
+        "uploaded_hashes": [
+          "662a6e4358504212",
+          "9676e588405f11da",
+          "94c4bcdcfbcd18b5",
+          "6f4466d31fa5af18",
+          "cd8e2a8cd5681b27",
+          "31b5de95770196dd",
+          "4b47d2dbeaa2f59a",
+          "a85965c251b0fd88",
+          "e939723450788442",
+          "6a20d3808c4b4651"
+        ],
+        "chapter_id": 793
+      },
+      "AWS Support App in Slack": {
+        "uploaded_hashes": [
+          "09fb05213e4e0af1"
+        ],
+        "chapter_id": 804
+      },
+      "Prerequisites": {
+        "uploaded_hashes": [
+          "7aac86cdf3fd0036",
+          "c959ffea086a116c",
+          "5ab0e52c6ec510c6",
+          "ba1e700c1ea9eb7f"
+        ],
+        "chapter_id": 806
+      },
+      "Authorize a Slack workspace": {
+        "uploaded_hashes": [
+          "43085f9e70f3999e",
+          "c7b29e6dc0567792"
+        ],
+        "chapter_id": 811
+      },
+      "Con\ufb01guring a Slack channel": {
+        "uploaded_hashes": [
+          "7ae29af86fabbf92",
+          "9bc4edb99d8958d4"
+        ],
+        "chapter_id": 814
+      },
+      "Creating support cases in a Slack channel": {
+        "uploaded_hashes": [
+          "beaa84101f31819c",
+          "d7a13bec07b87eac"
+        ],
+        "chapter_id": 817
+      },
+      "Replying to support cases in Slack": {
+        "uploaded_hashes": [
+          "a05f46f22948c2f4"
+        ],
+        "chapter_id": 820
+      },
+      "Join a live chat session with Support": {
+        "uploaded_hashes": [
+          "d09c10a427135851",
+          "e8063cf853726baa"
+        ],
+        "chapter_id": 822
+      },
+      "Searching for support cases in Slack": {
+        "uploaded_hashes": [
+          "19b42b2d7133f5b4"
+        ],
+        "chapter_id": 825
+      },
+      "Resolving a support case in Slack": {
+        "uploaded_hashes": [
+          "91b1677e550e7f2b"
+        ],
+        "chapter_id": 827
+      },
+      "Reopening a support case in Slack": {
+        "uploaded_hashes": [
+          "08c32c230ad862bc"
+        ],
+        "chapter_id": 829
+      },
+      "App": {
+        "uploaded_hashes": [
+          "7a054ff367c4f76d"
+        ],
+        "chapter_id": 831
+      },
+      "Support App": {
+        "uploaded_hashes": [
+          "35acf6d0ec4fabda"
+        ],
+        "chapter_id": 833
+      },
+      "AWS Support App in Slack commands": {
+        "uploaded_hashes": [
+          "0828a7d7d2f3ef8a"
+        ],
+        "chapter_id": 835
+      },
+      "Center Console": {
+        "uploaded_hashes": [
+          "d7fc7bfc63035c03"
+        ],
+        "chapter_id": 837
+      },
+      "CloudFormation": {
+        "uploaded_hashes": [
+          "94d3e792c18350bc",
+          "f7b2cc8f68de06ba",
+          "5612d2220ef74158",
+          "33729af8b6de86db"
+        ],
+        "chapter_id": 839
+      },
+      "Security in AWS Support": {
+        "uploaded_hashes": [
+          "592563e9df330f76"
+        ],
+        "chapter_id": 844
+      },
+      "Data protection in AWS Support": {
+        "uploaded_hashes": [
+          "0054192e4556bc79"
+        ],
+        "chapter_id": 846
+      },
+      "Security for your AWS Support cases": {
+        "uploaded_hashes": [
+          "15e24eb2d5cb2982"
+        ],
+        "chapter_id": 848
+      },
+      "Identity and access management for AWS Support": {
+        "uploaded_hashes": [
+          "eb6cfce6abfc94fd",
+          "b901c2505820b251",
+          "780be4089d16a6d3",
+          "50547684eabb2bb4",
+          "870561254f290fe2",
+          "36f5546203b795dc",
+          "ece5c7cff2b8ca1c",
+          "565cc6b34c113752",
+          "eb88b32750dfba2c",
+          "4ffae91aed26fa32",
+          "aad5b0f47975d349",
+          "585d38ed27f5d076",
+          "dfd31cb49f03365b",
+          "603772fae5d835a8",
+          "14df9f41845e4fee",
+          "f8cb15dac7d2dbd9",
+          "a7fa7b6a1f799649",
+          "0516402f1ac3cb31",
+          "2b75d586ecddc6b0",
+          "f5ec74af7ae3b8aa",
+          "bbd2ee9ac17cc4dd",
+          "85303a0fb9ec5520",
+          "b7bcb18c901d6f6f",
+          "b6ee0127142bfee0",
+          "445b03ca3de5169f",
+          "0046b4cb10e4d8c5",
+          "68fc1b2fb951d85c",
+          "5132d3e0cc4f9ba1",
+          "6bcca89c8762d4e5",
+          "42cd3953dace6a9e",
+          "0fb70836353f4772",
+          "b04cf16ef3fcc195",
+          "f4d7f04af981e856",
+          "83811e3d1556b8d0",
+          "79989b437dbdc026",
+          "5fc6f51bfefa1b83",
+          "ad2f5d5f4904dc92",
+          "0eca79b66cef112d",
+          "51ef65def7bb01b3",
+          "fc5cfe6e12d8438c",
+          "267ac8c37c28558c"
+        ],
+        "chapter_id": 850
+      },
+      "Resilience in AWS Support": {
+        "uploaded_hashes": [
+          "ba2652899f47689f"
+        ],
+        "chapter_id": 893
+      },
+      "Con\ufb01guration and vulnerability analysis in Support": {
+        "uploaded_hashes": [
+          "7d9c8b694e03f8ed"
+        ],
+        "chapter_id": 895
+      },
+      "Code examples for Support using AWS SDKs": {
+        "uploaded_hashes": [
+          "b63a973755dfeec0"
+        ],
+        "chapter_id": 897
+      },
+      "Basic examples for Support using AWS SDKs": {
+        "uploaded_hashes": [
+          "4483575c259fcca0",
+          "6704d40e92ea6886",
+          "7ed705bdd1e3dbf3",
+          "96be000845c3814f",
+          "870db21641b49fce",
+          "8e1a335d78e4114f",
+          "60a4f5892aa3293d",
+          "348992c8242cc842",
+          "ddf191b2846c3f94",
+          "51b9de3e212d4b0c",
+          "19264b6078223d9f",
+          "c93e89b89fb958f8",
+          "5e2de120bdc325fa",
+          "2b4f0b3a86a67894",
+          "79f168a547abcc3c",
+          "13e5fee75751a436",
+          "3a7c58ae5a9e4010",
+          "54d95464e93e2106",
+          "53b125b923474240",
+          "f32d3ed86030106a",
+          "fe623986b74ac80e",
+          "fcaa4140a5c4bb7b",
+          "626eb2a31ae1cf27",
+          "2a93271a3e21ec06",
+          "d98f6ddce26bec96",
+          "7df231d33b3ac03d",
+          "5b54cbe5ddb413ab",
+          "cb15ee65101f27ec",
+          "32363679d7ada86d",
+          "dcc3e9b80c2a11f6",
+          "4c4435fa366e2732",
+          "5f81863950c35a20",
+          "be3fad6fa330aace",
+          "14f5efae5f3b0135",
+          "fcb2b410f4045e67",
+          "38fe908f58ae2bb9",
+          "561fb730becfdd85",
+          "fe92b7e963a950bc",
+          "187630a5115a9836",
+          "20208f9f3ed59815",
+          "b55b782a5319459f",
+          "5f5e0fb8db6f30df",
+          "37badd580a123ae7",
+          "e0330b8dde4645b1",
+          "97dcaeb6052fd3ac",
+          "78984d5372be885d",
+          "b050caee429d23b9"
+        ],
+        "chapter_id": 899
+      },
+      "Amazon EventBridge": {
+        "uploaded_hashes": [
+          "b1cb78f2de3ffe79",
+          "caf92f03ef83e3ce",
+          "6960a1e1254f23a6"
+        ],
+        "chapter_id": 947
+      },
+      "Logging AWS Support API calls with AWS CloudTrail": {
+        "uploaded_hashes": [
+          "16b9487ee9cbf4d6",
+          "62c4ba3ed1be1daa"
+        ],
+        "chapter_id": 951
+      },
+      "CloudTrail": {
+        "uploaded_hashes": [
+          "8c94dd2711fbd7a2",
+          "ae0a446f60666b4d",
+          "cd1532da5f323a50",
+          "a9f7a32f173c2e10",
+          "69a495b641ed0170",
+          "8d41ef896c4937f6"
+        ],
+        "chapter_id": 954
+      },
+      "Logging AWS Support Plans API calls with AWS CloudTrail": {
+        "uploaded_hashes": [
+          "65663e9e12b4061f",
+          "cf45936f93f953e9",
+          "e1def8cb57dbd39e",
+          "aab7d4f6d801bb17",
+          "f706efa6b20d0613"
+        ],
+        "chapter_id": 958
+      },
+      "Monitoring and logging for AWS Trusted Advisor": {
+        "uploaded_hashes": [
+          "9c810b92df3eed94"
+        ],
+        "chapter_id": 964
+      },
+      "EventBridge": {
+        "uploaded_hashes": [
+          "6783837f1d50f88f",
+          "87f00028dc26f2fb"
+        ],
+        "chapter_id": 966
+      },
+      "Advisor metrics": {
+        "uploaded_hashes": [
+          "2ad6925e3d4b8184",
+          "88ee4da9d4069260",
+          "4610500e3a5d7550",
+          "c4a3cc1190cd37d0"
+        ],
+        "chapter_id": 969
+      },
+      "Service-speci\ufb01c troubleshooting": {
+        "uploaded_hashes": [
+          "485b72a4b2fbcf13",
+          "0fffd512c468feec"
+        ],
+        "chapter_id": 977
+      },
+      "Document history": {
+        "uploaded_hashes": [
+          "b150235042138b87",
+          "7f9407c0629f9223",
+          "ab97de7553e2c381",
+          "e759aa85a79b6434",
+          "e24b14e163f49ad6",
+          "5608f910d7ac2574",
+          "de2e0a0b6022e52c",
+          "a90dae489e655825",
+          "afd4de2eea6770e0",
+          "9a2fdc126c04e403",
+          "cf0e22bb9c429527",
+          "2bd5bae6f4e09a0c"
+        ],
+        "chapter_id": 980
+      },
+      "Earlier updates": {
+        "uploaded_hashes": [
+          "a06457e7c6fb7139",
+          "a5fbc9f5e2e1e4d5"
+        ],
+        "chapter_id": 993
+      }
+    },
+    "shelf_id": 543
+  }
+}
